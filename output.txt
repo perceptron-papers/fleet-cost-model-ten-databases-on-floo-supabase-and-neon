@@ -1,0 +1,11 @@
+Fleet: 10 databases, 1 GB each, month = 730 hours
+Supabase Pro, 10 Micro projects, always on:      $  113.11/mo
+Neon Launch, heartbeat every minute, never sleeps: $  196.95/mo
+Neon Launch, awake 1 hour a day:                 $   11.56/mo
+Floo Pro, usage under the 3-credit minimum:      $   30.00/mo cash
+Floo Pro, measured minute-write unit $6/db:      $   60.00/mo cash
+
+Per database, heartbeat fleet:
+  Supabase marginal project: $9.81 plus plan share
+  Neon never-sleeping floor: $19.70
+  Floo measured minute-write unit: $6.00, minimum $3.00
